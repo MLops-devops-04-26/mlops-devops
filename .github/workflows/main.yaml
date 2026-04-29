@@ -1,0 +1,11 @@
+name: main ci workflow
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  call-reusable:
+    uses: ./.github/workflows/reusable.yaml
+    with:
+      environment: "production" 
